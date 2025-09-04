@@ -1,7 +1,7 @@
 import express from "express";
 import cors from "cors";
 import { json } from "express";
-import todoRoutes from "./routes/todoRoutes";
+import todoRoutes from "./routes/todoRoutes.js";
 
 const app = express();
 app.use(cors());
