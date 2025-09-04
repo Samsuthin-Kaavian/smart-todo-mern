@@ -1,0 +1,126 @@
+name: Task Template
+description: Template for creating new tasks
+title: "ST00X: "
+labels: ["task"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Task Information
+        
+        Use this template to create a new task for the Smart Todo App.
+  
+  - type: input
+    id: task-code
+    attributes:
+      label: Task Code
+      description: The task code (e.g., ST001, ST002, ST003)
+      placeholder: "ST001"
+      required: true
+  
+  - type: input
+    id: task-title
+    attributes:
+      label: Task Title
+      description: Brief description of what needs to be implemented
+      placeholder: "Schema Definition & MongoDB Connection"
+      required: true
+  
+  - type: dropdown
+    id: assignee
+    attributes:
+      label: Assignee
+      description: Team member responsible for this task
+      options:
+        - kokila-Kaavian
+        - Samsuthin-Kaavian
+        - Poomathi-Kaavian
+      required: true
+  
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: Task priority level
+      options:
+        - High
+        - Medium
+        - Low
+      required: true
+  
+  - type: dropdown
+    id: task-type
+    attributes:
+      label: Task Type
+      description: Type of work required
+      multiple: true
+      options:
+        - Backend
+        - Frontend
+        - Database
+        - Documentation
+        - Testing
+        - DevOps
+  
+  - type: textarea
+    id: description
+    attributes:
+      label: Task Description
+      description: Detailed description of what needs to be implemented
+      placeholder: |
+        ## Overview
+        Brief overview of the task...
+        
+        ## Requirements
+        - [ ] Requirement 1
+        - [ ] Requirement 2
+        
+        ## Acceptance Criteria
+        - [ ] Criterion 1
+        - [ ] Criterion 2
+        
+        ## Files to Modify
+        - `path/to/file1.ts`
+        - `path/to/file2.tsx`
+        
+        ## Dependencies
+        List any dependencies on other tasks or components
+        
+        ## Notes
+        Additional information or context
+      required: true
+  
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: List the specific criteria that must be met for this task to be considered complete
+      placeholder: |
+        - [ ] Feature X is implemented
+        - [ ] Tests pass
+        - [ ] Documentation is updated
+        - [ ] Code review is completed
+      required: true
+  
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: List any tasks or components this task depends on
+      placeholder: |
+        - Task ST001 must be completed first
+        - Database connection must be established
+        - API endpoints must be available
+      required: false
+  
+  - type: textarea
+    id: additional-notes
+    attributes:
+      label: Additional Notes
+      description: Any other information that might be helpful
+      placeholder: |
+        - Links to relevant documentation
+        - Design considerations
+        - Performance requirements
+      required: false
